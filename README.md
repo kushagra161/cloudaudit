@@ -1,5 +1,8 @@
 # CloudAudit — CIS-Mapped AWS Security Posture Scanner
 
+
+![cloudaudit_report](docs/3_cloudaudit_report.png)
+
 A Python/boto3 tool that audits an AWS account against the **CIS AWS Foundations Benchmark**, scores its security posture (0–100), produces an HTML dashboard, **auto-remediates safe misconfigurations**, can gate CI pipelines, and runs weekly as a serverless Lambda that emails a report link.
 
 ## Checks
